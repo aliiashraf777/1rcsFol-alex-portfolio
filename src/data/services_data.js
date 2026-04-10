@@ -1,4 +1,4 @@
-const Services_Data = [
+const Services_Data = [ 
     {
         s_no:"01",
         s_name:"Web design",
