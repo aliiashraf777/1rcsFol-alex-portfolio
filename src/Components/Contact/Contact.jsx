@@ -1,7 +1,7 @@
 import SectionTitle from '../SectionTitle/SectionTitle';
 import './Contact.css';
 import { mail_icon, location_icon, call_icon } from '../../utils/images';
- 
+  
 const Contact = () => {
     return (
         <div className='contact' id='contact'>
