@@ -1,6 +1,6 @@
 import './Footer.css';
 import { footer_logo, user_icon } from '../../utils/images';
- 
+  
 const Footer = () => {
     return (
         <div className='footer'>
