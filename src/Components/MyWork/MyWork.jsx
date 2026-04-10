@@ -2,7 +2,7 @@ import mywork_data from '../../data/mywork_data';
 import SectionTitle from '../SectionTitle/SectionTitle';
 import './MyWork.css';
 import { arrow_icon } from '../../utils/images';
- 
+  
 const MyWork = () => {
     return (
         <div className='mywork' id='mywork'>
