@@ -2,7 +2,7 @@ import Services_Data from '../../data/services_data';
 import SectionTitle from '../SectionTitle/SectionTitle';
 import './Services.css';
 import { arrow_icon } from '../../utils/images.js';
- 
+  
 const Services = () => {
     return (
         <div className='services' id='services'>
