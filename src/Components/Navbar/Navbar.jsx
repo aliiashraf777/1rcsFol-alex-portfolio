@@ -3,7 +3,7 @@ import logo from '../../assets/logo.svg'
 import { useState, useRef } from 'react';
 import { nav_underline, menu_open, menu_close } from '../../utils/images';
 import AnchorLink from 'react-anchor-link-smooth-scroll';
-  
+   
 const Navbar = () => {
     const [menu, setMenu] = useState('home')
     const menuRef = useRef();
