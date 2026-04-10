@@ -1,0 +1,78 @@
+.mywork {
+    /* width: 100%;
+    max-width: 100%; */
+    /* border: 1px solid salmon; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin: 80px 60px;
+    box-sizing: border-box;
+}
+
+.mywork__container {
+    /* width: 100%;
+    max-width: 100%; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.mywork__container-box {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.mywork__container-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+
+    transform: scale(1.01);
+    transition: all 0.3s ease-in;
+}
+
+.mywork__container-box img:hover {
+    transform: scale(1.001);
+    cursor: pointer;
+}
+
+.mywork__btn {
+    display: flex;
+    gap: 15px;
+    border-radius: 50px;
+    border: 2px solid white;
+    padding: 20px 35px;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 80px;
+    transition: all 0.3s ease-in;
+    cursor: pointer;
+}
+
+.mywork__btn:hover {
+    gap: 25px;
+    transition: 0.6s;
+}
+
+
+@media screen and (max-width: 768px) {
+    .mywork__container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .mywork__container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}

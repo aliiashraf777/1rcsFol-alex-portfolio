@@ -1,0 +1,122 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 150px;
+    margin: 20px 60px;
+}
+
+.navbar img {
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar img:hover {
+    transform: scale(1.03);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.navbar__menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    font-size: 20px;
+}
+
+.navbar__menu li {
+    position: relative;
+}
+
+.navbar__menu li img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    right: -10px;
+    z-index: -1;
+    width: 100%;
+    width: 70%;
+}
+
+.navbar__menu li a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar__connect {
+    padding: 20px 40px;
+    padding: 15px 30px;
+    border-radius: 50px;
+    background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%);
+    font-size: 22px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.navbar__connect:hover {
+    transform: scale(1.03);
+}
+
+.anchor-link {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-mob-open,
+.nav-mob-close {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        margin: 20px 50px;
+    }
+
+    .navbar__connect {
+        display: none;
+    }
+
+    .nav-mob-open {
+        display: block;
+        position: fixed;
+        right: 30px;
+    }
+
+    .nav-mob-close {
+        /* border: 1px solid; */
+        display: block;
+        position: relative;
+        top: 30px;
+        left: 290px;
+        left: 130px;
+        /* left: 0px; */
+        /* right: 290px; */
+        /* right: 0px; */
+        width: 30px;
+        margin-bottom: 50px;
+    }
+
+    .navbar__menu {
+        /* border: 1px solid salmon; */
+        position: fixed;
+        top: 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        background: #1f0016;
+        width: 350px;
+        height: 100%;
+        z-index: 2;
+        transition: right 0.3s;
+        right: -350px;
+        /* left: -350px; */
+        /* left: 0; */
+    }
+
+    .navbar__menu li {
+        font-size: 30px;
+        /* padding-left: 100px; */
+        flex-direction: row;
+        gap: 20px;
+    }
+}
