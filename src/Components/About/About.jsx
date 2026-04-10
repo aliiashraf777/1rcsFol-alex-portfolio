@@ -1,7 +1,7 @@
 import './About.css';
 import SectionTitle from '../SectionTitle/SectionTitle';
 import profile_img from '../../assets/about_profile.svg';
- 
+  
 const About = () => {
     return (
         <div className='about' id='about'>
