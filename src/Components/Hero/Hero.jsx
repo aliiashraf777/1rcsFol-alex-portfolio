@@ -2,7 +2,7 @@ import './Hero.css';
 import profile_img from '../../assets/profile_img.svg';
 
 const Hero = () => {
-    return ( 
+    return (  
         <div className='hero' id='hero'>
             <img src={profile_img} alt="profile" className='hero__profile' />
             <h1>
